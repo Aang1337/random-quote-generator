@@ -1,0 +1,56 @@
+@import url(https://fonts.googleapis.com/css?family=Hind+Siliguri:300,regular,500,600,700);
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Hind Siliguri', sans-serif;
+}
+
+/* main card */
+.card {
+  background: white;
+  padding: 40px;
+  width: 400px;
+  text-align: center;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* heading */
+.card h1 {
+  margin-bottom: 20px;
+}
+
+/* quote text */
+.quote {
+  font-size: 18px;
+  margin-bottom: 25px;
+  color: #555;
+}
+
+/* button design */
+button,
+#copy-btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  background: #4caf50;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-right: 1.2rem;
+}
+
+#copy-btn {
+  background-color: rgb(28, 160, 94);
+}
+
+/* hover effect */
+button:hover {
+  background: #45a049;
+  transform: scale(1.05);
+}
